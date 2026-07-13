@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Jayadev Goskula — Senior Full Stack Engineer Portfolio" />
+    <meta name="author" content="Jayadev Goskula" />
+    <meta
+      name="keywords"
+      content="Jayadev Goskula, Full Stack Engineer, Java Developer, Spring Boot, React, AWS, Kafka, Microservices"
+    />
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <title>Jayadev Goskula | Senior Full Stack Engineer</title>
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <style>
+      :root {
+        --bg: #0d0518;
+        --bg-card: #170b2a;
+        --violet: #8b5cf6;
+        --magenta: #ec4899;
+        --cyan: #22d3ee;
+        --text: #e2d9f3;
+        --muted: #a78bda;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      /* Hero */
+      #particles-js {
+        background: #0d0518;
+        background: linear-gradient(135deg, #1e0a3c 0%, #4c1d95 45%, #9d174d 100%);
+      }
+      .site-title {
+        background: linear-gradient(90deg, #22d3ee, #8b5cf6, #ec4899);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        filter: drop-shadow(0 2px 12px rgba(139, 92, 246, 0.5));
+      }
+      .site-description {
+        color: #e9d5ff;
+      }
+      .header-icons .icon {
+        transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+      }
+      .header-icons .icon:hover {
+        color: var(--magenta);
+        transform: translateY(-4px) scale(1.15);
+        text-shadow: 0 0 20px rgba(236, 72, 153, 0.8);
+      }
+      .header-links .link {
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 30px;
+        padding: 8px 22px;
+        transition: all 0.3s ease;
+      }
+      .header-links .link:hover {
+        background: linear-gradient(90deg, var(--violet), var(--magenta));
+        border-color: transparent;
+        box-shadow: 0 6px 24px rgba(236, 72, 153, 0.45);
+      }
+
+      /* Sections */
+      section h1 {
+        background: linear-gradient(90deg, var(--violet), var(--magenta));
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+      }
+      .user-details p {
+        color: var(--text);
+      }
+
+      /* Tech cards */
+      .tech {
+        background: var(--bg-card);
+        border: 1px solid rgba(139, 92, 246, 0.25);
+        border-radius: 16px;
+        padding: 18px 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      }
+      .tech:hover {
+        transform: translateY(-6px);
+        border-color: var(--magenta);
+        box-shadow: 0 12px 32px rgba(236, 72, 153, 0.25);
+      }
+      .tech h2 {
+        color: var(--cyan);
+      }
+      .tech p {
+        color: var(--muted);
+      }
+
+      /* Experience cards */
+      .user-projects {
+        background: var(--bg-card);
+        border: 1px solid rgba(139, 92, 246, 0.25);
+        border-left: 4px solid;
+        border-image: linear-gradient(180deg, var(--violet), var(--magenta)) 1;
+        border-radius: 14px;
+        padding: 24px 28px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .user-projects:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 40px rgba(139, 92, 246, 0.3);
+      }
+      .user-projects .contents-full {
+        width: 100%;
+        text-align: center;
+      }
+      .user-projects h3 {
+        color: #f5f3ff;
+      }
+      .exp-meta {
+        display: inline-block;
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.9rem;
+        margin: 4px 0 14px 0;
+        padding: 4px 16px;
+        border-radius: 20px;
+        background: linear-gradient(90deg, var(--violet), var(--magenta));
+      }
+      .user-projects ul {
+        text-align: justify;
+        padding-left: 20px;
+        line-height: 1.7;
+      }
+      .user-projects li {
+        color: var(--text);
+        font-size: 1.05rem;
+      }
+      .user-projects li::marker {
+        color: var(--magenta);
+      }
+      .user-projects p {
+        color: var(--text);
+      }
+      .user-projects strong {
+        color: var(--cyan);
+        font-weight: 700;
+      }
+
+      /* Footer */
+      .footer {
+        background: #170b2a;
+        color: var(--muted);
+      }
+      .footer a:hover {
+        color: var(--magenta);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="particles-js">
+      <div class="header">
+        <h1>
+          <span class="site-title">JAYADEV GOSKULA</span>
+          <span class="site-description">Senior Full Stack Engineer • Java & Spring Boot • React • AWS • Generative AI</span>
+        </h1>
+        <div class="header-icons">
+          <a aria-label="My LinkedIn Profile" target="_blank" href="https://www.linkedin.com/in/jayadev-jay-54b244172/">
+            <i class="icon fa fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a aria-label="Send Email" href="mailto:jayadev.goskula@gmail.com" target="_blank">
+            <i class="icon fa fa-envelope"></i>
+          </a>
+          <a aria-label="Call Me" href="tel:+19135653908">
+            <i class="icon fa fa-phone" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="header-links">
+          <a class="link" href="#about" data-scroll>About Me</a>
+          <a class="link" href="#projects" data-scroll>Experience</a>
+        </div>
+      </div>
+      <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="user-details">
+        <h1>My Story</h1>
+        <p>
+          I am a Senior Full Stack Engineer with 5 years of experience designing and developing cloud-native
+          applications, microservices, and enterprise platforms using Java, Spring Boot, Spring Cloud, React, AWS, and
+          Apache Kafka. I specialize in building scalable REST APIs, event-driven architectures, distributed systems,
+          and secure enterprise solutions, with hands-on experience in Kubernetes, Docker, Terraform, PostgreSQL, and
+          CI/CD automation. I also work with Generative AI technologies including Azure OpenAI, AWS Bedrock, LangChain,
+          Retrieval-Augmented Generation (RAG), and LLM integrations. I hold a Master of Science in Computer Science
+          from the University of Central Missouri and am certified as an Oracle Certified Professional Java SE
+          Developer, AWS Developer Associate, and Certified Kubernetes Application Developer.
+        </p>
+      </div>
+
+      <div class="user">
+        <div class="tech">
+          <h2>Languages</h2>
+          <i class="devicon-java-plain-wordmark colored"></i>
+          <i class="devicon-python-plain colored"></i>
+          <i class="devicon-javascript-plain colored"></i>
+          <i class="devicon-typescript-plain colored"></i>
+          <p>Java 17/21, Python, JavaScript, TypeScript, and SQL for enterprise application development.</p>
+        </div>
+
+        <div class="tech">
+          <h2>Backend</h2>
+          <i class="devicon-spring-plain-wordmark colored"></i>
+          <i class="devicon-postgresql-plain-wordmark colored"></i>
+          <i class="devicon-mongodb-plain-wordmark colored"></i>
+          <i class="devicon-redis-plain-wordmark colored"></i>
+          <p>Spring Boot, Hibernate, REST & GraphQL APIs, Kafka, and microservices with PostgreSQL, MongoDB, Redis.</p>
+        </div>
+
+        <div class="tech">
+          <h2>Frontend</h2>
+          <i class="devicon-react-original colored"></i>
+          <i class="devicon-angularjs-plain colored"></i>
+          <i class="devicon-html5-plain-wordmark colored"></i>
+          <i class="devicon-css3-plain-wordmark colored"></i>
+          <p>React.js, Next.js, Angular, Redux, HTML5, CSS3, and Tailwind CSS for responsive enterprise UIs.</p>
+        </div>
+
+        <div class="tech">
+          <h2>Cloud & DevOps</h2>
+          <i class="devicon-amazonwebservices-original colored"></i>
+          <i class="devicon-docker-plain-wordmark colored"></i>
+          <i class="devicon-kubernetes-plain-wordmark colored"></i>
+          <i class="devicon-jenkins-line colored"></i>
+          <p>AWS, Azure, Docker, Kubernetes, Terraform, Jenkins, and GitHub Actions for CI/CD automation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="projects">
+      <div class="user-details">
+        <h1>Professional Experience</h1>
+      </div>
+
+      <!-- Experience #1: Goldman Sachs -->
+      <div class="user-projects">
+        <div class="contents-full">
+          <h3>Senior Full Stack Engineer — Goldman Sachs, USA</h3>
+          <p class="exp-meta">Aug 2024 – Present</p>
+          <ul>
+            <li>Architected a real-time trade surveillance platform processing 250K+ market events annually, enabling compliance teams to identify suspicious trading activity 40% faster.</li>
+            <li>Engineered Kafka-driven event processing pipelines handling 700+ trading events daily, reducing monitoring delays by 35% and enabling near real-time risk detection.</li>
+            <li>Delivered high-performance REST and GraphQL APIs supporting 50K+ daily compliance queries, reducing data retrieval latency for analyst investigations.</li>
+            <li>Integrated Azure OpenAI services into compliance workflows and leveraged Claude AI for AI-assisted development, improving developer productivity by 25%.</li>
+            <li>Built React.js and TypeScript compliance dashboards enabling real-time visualization of trading alerts, cutting investigation turnaround time by 30%.</li>
+            <li>Strengthened enterprise security with OAuth2, OpenID Connect, JWT, RBAC, and centralized audit logging for 10K+ internal users; mentored 4 junior engineers.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Experience #2: UnitedHealth Group -->
+      <div class="user-projects">
+        <div class="contents-full">
+          <h3>Full Stack Java Engineer — UnitedHealth Group, India</h3>
+          <p class="exp-meta">Jul 2022 – Jul 2023</p>
+          <ul>
+            <li>Developed scalable Java 17, Spring Boot, and Hibernate microservices for healthcare claims, member eligibility, and provider management platforms.</li>
+            <li>Built responsive healthcare portals with Angular, TypeScript, and RxJS, reducing task completion time for claims specialists by 30%.</li>
+            <li>Designed secure, HIPAA-compliant REST APIs integrating claims, member, provider, and billing systems across the enterprise.</li>
+            <li>Implemented Apache Kafka event-driven communication, reducing data synchronization delays by 35% across integrated healthcare systems.</li>
+            <li>Improved application response times by 40% through PostgreSQL query optimization, JPA tuning, and caching strategies.</li>
+            <li>Automated deployments with Jenkins, Docker, AWS, and CI/CD pipelines, increasing release frequency and reducing production defects.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Experience #3: Mphasis -->
+      <div class="user-projects">
+        <div class="contents-full">
+          <h3>Software Engineer — Mphasis, India</h3>
+          <p class="exp-meta">Jun 2020 – Jun 2022</p>
+          <ul>
+            <li>Developed a customer service management platform using Java, Spring MVC, Angular, PostgreSQL, and AWS across multiple business units.</li>
+            <li>Improved operational productivity by 30% by automating customer onboarding, ticket routing, and service workflows.</li>
+            <li>Accelerated feature delivery with reusable Angular components, shared services, and modular UI libraries.</li>
+            <li>Improved responsiveness for 15K+ active users through PostgreSQL indexing, query optimization, and connection pooling.</li>
+            <li>Contributed to AWS cloud migration and Docker-based containerized deployments with CI/CD automation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Education & Certifications -->
+      <div class="user-projects">
+        <div class="contents-full">
+          <h3>Education & Certifications</h3>
+          <p style="text-align: justify">
+            <strong>Master of Science in Computer Science</strong> — University of Central Missouri, USA (Aug 2023 – May 2025)
+          </p>
+          <ul>
+            <li>Oracle Certified Professional Java SE Developer</li>
+            <li>AWS Developer Associate</li>
+            <li>Certified Kubernetes Application Developer (CKAD)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer"></footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="./assets/js/sweet-scroll.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
